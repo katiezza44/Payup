@@ -106,6 +106,11 @@ while round_number <= rounds:
     else:
         print("Game over.")
 
+    round_number += 1
+print("Thanks for playing!")
+
+print(f"Your final score is {score} out of {rounds}")
+
 if score == 1:
     print("Nice try.")
 elif score == 2:
@@ -116,11 +121,6 @@ elif score == 4:
     print("Almost full marks!")
 elif score == 5:
     print("A perfect score!")
-    round_number += 1
-print("Thanks for playing!")
-
-print(f"Your final score is {score} out of {rounds}")
-
 # Tuples are immutable, meaning they cannot be changed after they are created. They are defined using parentheses () and can contain elements of different data types.
 
 
@@ -150,5 +150,5 @@ print(20/4)
 print(int(7.9))
 number = int("12.5")
 print(number)
-
+# hi 
 
