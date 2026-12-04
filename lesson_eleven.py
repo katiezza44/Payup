@@ -14,3 +14,5 @@
 # 2. Staging area: this is where you add files to be committed
 # 3. Local Respository
 # 4. Remote Repository: this is where you push your changes to the remote repository on GitHub or any other hosting service.
+
+# New week
