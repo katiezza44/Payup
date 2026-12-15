@@ -31,4 +31,18 @@ print(average)
 # Accepts the average score.
 # Returns the appropriate grade using these conditions:
 
-def get_grade()
+def get_grade(average):
+    if average >= 70:
+        return "A"
+    elif average >= 60:
+        return "B"
+    elif average >= 50:
+        return "c"
+    elif average >= 40:
+        return "D" 
+    else :
+        return "F"
+
+results = get_grade(70)
+
+print(results)  

@@ -46,3 +46,19 @@ def check_age(age):
         print("You are a minor.")
 
 check_age(20)  # Output: You are an adult.
+
+
+import random
+
+def roll_dice():
+    roll = random.randint(1, 6)
+    print(f"You rolled a {roll}.")
+
+
+def throw_dice():
+    roll_dice()  # Output: You rolled a random number between 1 and 6.
+    roll_dice()  # Output: You rolled a random number between 1 and 6.
+
+# roll_dice()  # Output: You rolled a random number between 1 and 6.
+
+throw_dice()  # Output: You rolled a random number between 1 and 6. (twice)
